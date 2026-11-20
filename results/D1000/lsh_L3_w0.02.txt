@@ -1,0 +1,121 @@
+LSH
+Query: i_autannes
+Rank-1: v_apprentices/4
+Recall@5: 0
+Recall@10: 0
+AP@10: 0
+Query: i_books
+Recall@5: 0
+Recall@10: 0
+AP@10: 0
+Query: i_boutique
+Recall@5: 0
+Recall@10: 0
+AP@10: 0
+Query: i_dome
+Recall@5: 0
+Recall@10: 0
+AP@10: 0
+Query: i_kurhaus
+Rank-1: im666.jpg
+Rank-2: im665.jpg
+Recall@5: 0
+Recall@10: 0
+AP@10: 0
+Query: i_miniature
+Recall@5: 0
+Recall@10: 0
+AP@10: 0
+Query: i_nuts
+Recall@5: 0
+Recall@10: 0
+AP@10: 0
+Query: i_objects
+Rank-1: i_objects/2
+Rank-2: v_tabletop/3
+Rank-3: i_dome/3
+Recall@5: 0.2
+Recall@10: 0.2
+AP@10: 0.2
+Query: i_porta
+Recall@5: 0
+Recall@10: 0
+AP@10: 0
+Query: i_tools
+Recall@5: 0
+Recall@10: 0
+AP@10: 0
+Query: i_toy
+Recall@5: 0
+Recall@10: 0
+AP@10: 0
+Query: v_abstract
+Recall@5: 0
+Recall@10: 0
+AP@10: 0
+Query: v_apprentices
+Rank-1: im426.jpg
+Recall@5: 0
+Recall@10: 0
+AP@10: 0
+Query: v_astronautis
+Rank-1: im752.jpg
+Recall@5: 0
+Recall@10: 0
+AP@10: 0
+Query: v_azzola
+Rank-1: i_boutique/3
+Recall@5: 0
+Recall@10: 0
+AP@10: 0
+Query: v_bird
+Recall@5: 0
+Recall@10: 0
+AP@10: 0
+Query: v_birdwoman
+Recall@5: 0
+Recall@10: 0
+AP@10: 0
+Query: v_churchill
+Recall@5: 0
+Recall@10: 0
+AP@10: 0
+Query: v_gardens
+Recall@5: 0
+Recall@10: 0
+AP@10: 0
+Query: v_strand
+Recall@5: 0
+Recall@10: 0
+AP@10: 0
+Query: v_tabletop
+Rank-1: im591.jpg
+Rank-2: im682.jpg
+Rank-3: im34.jpg
+Recall@5: 0
+Recall@10: 0
+AP@10: 0
+Query: v_wall
+Recall@5: 0
+Recall@10: 0
+AP@10: 0
+Query: v_yard
+Recall@5: 0
+Recall@10: 0
+AP@10: 0
+
+--- Συνολικά Αποτελέσματα ---
+Mean Recall@5: 0.00869565
+Mean Recall@10: 0.00869565
+mAP@10: 0.00869565
+Average query time: 0.00858735 ms
+
+--- Ανάλυση ανά κατηγορία ---
+[Illumination]
+Mean Recall@5: 0.0181818
+Mean Recall@10: 0.0181818
+mAP@10: 0.0181818
+[Viewpoint]
+Mean Recall@5: 0
+Mean Recall@10: 0
+mAP@10: 0
