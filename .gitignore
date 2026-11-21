@@ -1,0 +1,11 @@
+*.o
+search
+verify
+hpatches
+hpatches/
+mirflickr
+mirflickr/
+results_val/
+results_test/
+test_verify.txt
+results_*.txt
